@@ -1,10 +1,10 @@
 # Theekshana Nirmal
 
-I like fixing problems I run into myself. If something keeps eating my time, or I notice I'm doing the same steps over and over, I automate it or build something to make it easier. Someone else is probably stuck on it as well, so I try to make it useful for them. I don't only work on my own problems, though.
+Most of what I build starts with a problem I've faced myself, often a task that takes longer than it should or has to be done again and again. When that happens, I try to automate it or make it a little easier. If others are dealing with the same thing, I hope it can help them too. I'm also glad to work on problems I haven't faced.
 
-Before writing code, I like to work out what the problem is, who has it and how the pieces should fit together. AI makes writing code much faster, so I think this matters even more now, because it's just as easy to build the wrong thing quickly.
+I try to understand a problem properly before writing any code: who has it, what they need and how the pieces should fit together. AI has made code much quicker to write, so I think this care matters even more now.
 
-What I want to end up with is something people can use, and that I can still understand and change later.
+My aim is to make things that are practical and easy to understand, and can change when people's needs do. I'm still learning to do that better with each project.
 
 I build my own tools under [theenix](https://theenix.com).
 
