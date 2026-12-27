@@ -26,4 +26,4 @@ Outside work, I enjoy the occasional casual game of [chess](https://lichess.org/
 
 ## Contact
 
-[theenix.com](https://theenix.com) · [LinkedIn](https://www.linkedin.com/in/theekshana-nirmal-bandara/) · [Email](mailto:contact@theenix.com)
+[theenix.com](https://theenix.com) · [LinkedIn](https://www.linkedin.com/in/theekshana-nirmal/) · [Blog](https://theek.medium.com/) · [Email](mailto:contact@theenix.com)
