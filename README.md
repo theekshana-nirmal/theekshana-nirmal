@@ -6,9 +6,9 @@ Currently a Software Engineer Intern at Intrepid, with work spanning planning, b
 
 ## Projects
 
-- [Libroo](https://github.com/theekshana-nirmal/Libroo): a Chrome and Edge extension that runs a list of research searches and exports the results. I was doing those searches by hand for my own research, so I built this and later published it on the [Chrome Web Store](https://chromewebstore.google.com/detail/libroo-research-collector/lihlihhdcfkjmjoinjglajfahkfheleg).
-- [TokenZap](https://github.com/theekshana-nirmal/token-zap): extra spaces and invisible characters in AI prompts waste tokens, so this library cleans them out automatically. Published on [npm](https://www.npmjs.com/package/@thee-nix/token-zap).
-- [Connectra backend](https://github.com/theekshana-nirmal/connectra-backend): a team project to bring university online classes, attendance and quizzes into one place, with a Spring Boot API.
+- [Libroo](https://github.com/theekshana-nirmal/Libroo): a Chrome and Edge extension that collects research papers and exports the results. I built it for the literature review in my research project, to automate searching for papers one by one, and later published it on the [Chrome Web Store](https://chromewebstore.google.com/detail/libroo-research-collector/lihlihhdcfkjmjoinjglajfahkfheleg).
+- [TokenZap](https://github.com/theekshana-nirmal/token-zap): a small library that cleans extra spaces and invisible characters from AI prompts. Available on [npm](https://www.npmjs.com/package/@thee-nix/token-zap).
+- [Connectra backend](https://github.com/theekshana-nirmal/connectra-backend): a Spring Boot API for university online classes, with meetings, attendance and quizzes. A team project.
 
 My [repositories](https://github.com/theekshana-nirmal?tab=repositories) also have learning projects, experiments and small tools. Some other work, including research experiments, is private.
 
