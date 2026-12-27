@@ -1,6 +1,6 @@
 # Theekshana Nirmal
 
-I build web apps, backend APIs and developer tools that solve everyday problems, mostly in TypeScript and Java.
+I turn everyday problems into working software, from planning and architecture to building, deployment and security.
 
 Currently a Software Engineer Intern at Intrepid, with work spanning planning, backend systems, MCP servers and DevOps.
 
@@ -10,7 +10,7 @@ Currently a Software Engineer Intern at Intrepid, with work spanning planning, b
 - [TokenZap](https://github.com/theekshana-nirmal/token-zap): a small library that cleans extra spaces and invisible characters from AI prompts. Available on [npm](https://www.npmjs.com/package/@thee-nix/token-zap).
 - [Connectra backend](https://github.com/theekshana-nirmal/connectra-backend): a Spring Boot API for university online classes, with meetings, attendance and quizzes. A team project.
 
-My [repositories](https://github.com/theekshana-nirmal?tab=repositories) also have learning projects, experiments and small tools. Some other work, including research experiments, is private.
+My [repositories](https://github.com/theekshana-nirmal?tab=repositories) also have learning projects, experiments and small tools. Some of my projects are private.
 
 ## Tools I use
 
