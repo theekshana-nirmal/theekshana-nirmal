@@ -6,7 +6,7 @@ Currently a Software Engineer Intern at Intrepid, with work spanning planning, b
 
 ## Projects
 
-- [Libroo](https://github.com/theekshana-nirmal/Libroo): a Chrome and Edge extension that collects research papers and exports the results. I built it for the literature review in my research project, to automate searching for papers one by one, and later published it on the [Chrome Web Store](https://chromewebstore.google.com/detail/libroo-research-collector/lihlihhdcfkjmjoinjglajfahkfheleg).
+- [Libroo](https://github.com/theekshana-nirmal/Libroo): a Chromium browser extension that helps automate the search work in a literature review. I built it for my own research project, where I was running searches one by one, and later published it on the [Chrome Web Store](https://chromewebstore.google.com/detail/libroo-research-collector/lihlihhdcfkjmjoinjglajfahkfheleg).
 - [TokenZap](https://github.com/theekshana-nirmal/token-zap): a small library that cleans extra spaces and invisible characters from AI prompts. Available on [npm](https://www.npmjs.com/package/@thee-nix/token-zap).
 - [Connectra backend](https://github.com/theekshana-nirmal/connectra-backend): a Spring Boot API for university online classes, with meetings, attendance and quizzes. A team project.
 
