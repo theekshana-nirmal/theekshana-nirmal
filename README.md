@@ -20,7 +20,7 @@ My [repositories](https://github.com/theekshana-nirmal?tab=repositories) also ha
 
 ## Now
 
-Building "Tutoo Budget" as a weekend side project under [theenix](https://theenix.com): a personal budget you keep by chatting with your AI assistant. I'm building its MCP server and ChatGPT plugin, and learning a lot about architecture, deployment, security and keeping costs low.
+Building "Tutoo Budget" as a weekend side project: a personal budget you keep by chatting with your AI assistant. It sits under [theenix](https://theenix.com), my own brand where I publish hobby projects as products. I'm building its MCP server and ChatGPT plugin, and learning a lot about architecture, deployment, security and keeping costs low.
 
 Outside work, I enjoy the occasional casual game of [chess](https://lichess.org/@/theekshana_nirmal).
 
