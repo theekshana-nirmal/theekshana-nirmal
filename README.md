@@ -2,6 +2,8 @@
 
 I build web apps, backend APIs and developer tools that solve everyday problems, mostly in TypeScript and Java.
 
+Currently a Software Engineer Intern at Intrepid, with work spanning planning, backend systems, MCP servers and DevOps.
+
 I like to understand a problem properly before writing code, and to build something practical that is easy to maintain.
 
 ## Projects
