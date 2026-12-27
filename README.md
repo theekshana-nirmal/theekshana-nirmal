@@ -6,7 +6,7 @@ Currently a Software Engineer Intern at Intrepid, with work spanning planning, b
 
 ## Projects
 
-- [Libroo](https://github.com/theekshana-nirmal/Libroo): a Chrome and Edge extension that runs a list of research searches and exports the results. Available on the [Chrome Web Store](https://chromewebstore.google.com/detail/libroo-research-collector/lihlihhdcfkjmjoinjglajfahkfheleg).
+- [Libroo](https://github.com/theekshana-nirmal/Libroo): I built this browser extension for my own research, to save the time spent running searches one by one, then published it on the [Chrome Web Store](https://chromewebstore.google.com/detail/libroo-research-collector/lihlihhdcfkjmjoinjglajfahkfheleg). It runs a list of searches and exports the results.
 - [TokenZap](https://github.com/theekshana-nirmal/token-zap): a library that removes wasted whitespace and invisible characters from AI prompts. Published on [npm](https://www.npmjs.com/package/@thee-nix/token-zap).
 - [Connectra backend](https://github.com/theekshana-nirmal/connectra-backend): a Spring Boot API for university online classes, covering meetings, attendance and quizzes. Built as a team project.
 
@@ -18,7 +18,7 @@ Currently a Software Engineer Intern at Intrepid, with work spanning planning, b
 
 ## Now
 
-Building Tutoo Budget as a weekend side project under [theenix](https://theenix.com): a personal budget you keep by chatting with your AI assistant. It has me working on MCP servers, ChatGPT plugin development, deployment and security.
+Building Tutoo Budget as a weekend side project under [theenix](https://theenix.com): a personal budget you keep by chatting with your AI assistant. I'm building its MCP server and ChatGPT plugin, and learning a lot about architecture, deployment, security and keeping costs low.
 
 Outside work, I enjoy the occasional casual game of [chess](https://lichess.org/@/theekshana_nirmal).
 
