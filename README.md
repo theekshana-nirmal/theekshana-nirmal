@@ -18,9 +18,9 @@ Currently a Software Engineer Intern at Intrepid, with work spanning planning, b
 
 ## Now
 
-Building Tutoo Budget, a personal budget you keep by chatting with your AI assistant, under [theenix](https://theenix.com).
+Building Tutoo Budget as a weekend side project under [theenix](https://theenix.com): a personal budget you keep by chatting with your AI assistant. It has me working on MCP servers, ChatGPT plugin development, deployment and security.
 
-Outside work, I enjoy weekend coding projects and the occasional casual game of [chess](https://lichess.org/@/theekshana_nirmal).
+Outside work, I enjoy the occasional casual game of [chess](https://lichess.org/@/theekshana_nirmal).
 
 ## Contact
 
