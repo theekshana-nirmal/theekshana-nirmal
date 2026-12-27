@@ -1,6 +1,6 @@
 # Theekshana Nirmal
 
-I solve everyday problems, sometimes with software or a small tool, and sometimes by finding a better way of doing things.
+I design and build practical solutions to everyday problems, from the first idea to something people can use. I learn as I go, by exploring new things, experimenting and testing them out.
 
 Currently a Software Engineer Intern at Intrepid, with work spanning planning, backend systems, MCP servers and DevOps.
 
