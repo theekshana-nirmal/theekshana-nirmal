@@ -1,6 +1,6 @@
 # Theekshana Nirmal
 
-I turn everyday problems into working software, from planning and architecture to building, deployment and security.
+I solve everyday problems, sometimes with software or a small tool, and sometimes by finding a better way of doing things.
 
 Currently a Software Engineer Intern at Intrepid, with work spanning planning, backend systems, MCP servers and DevOps.
 
@@ -20,7 +20,7 @@ My [repositories](https://github.com/theekshana-nirmal?tab=repositories) also ha
 
 ## Now
 
-Building Tutoo Budget as a weekend side project under [theenix](https://theenix.com): a personal budget you keep by chatting with your AI assistant. I'm building its MCP server and ChatGPT plugin, and learning a lot about architecture, deployment, security and keeping costs low.
+Building "Tutoo Budget" as a weekend side project under [theenix](https://theenix.com): a personal budget you keep by chatting with your AI assistant. I'm building its MCP server and ChatGPT plugin, and learning a lot about architecture, deployment, security and keeping costs low.
 
 Outside work, I enjoy the occasional casual game of [chess](https://lichess.org/@/theekshana_nirmal).
 
